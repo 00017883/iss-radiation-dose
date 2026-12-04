@@ -1,0 +1,18 @@
+# Monthly downloads and data not used in this project (setup.py rebuilds data/raw_24)
+data/raw/
+data/raw_24/
+data/radlab_DosTel1_2016.csv
+data/duplicates_on_timestamp.csv
+
+# Large model files (the notebook rebuilds them; the app uses models/lgbm.txt)
+models/*.joblib
+
+# Test notebooks
+eda_16_TEST.ipynb
+test_api_call.ipynb
+
+# Python, Jupyter and virtual environments
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
