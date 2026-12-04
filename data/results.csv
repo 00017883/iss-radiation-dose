@@ -1,0 +1,4 @@
+,MAE,RMSE,R2
+Random Forest,4.799,17.513,0.918
+LightGBM,4.877,17.673,0.917
+Neural network,4.971,17.225,0.921
