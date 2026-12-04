@@ -4,7 +4,7 @@ Machine Learning and Data Analytics coursework (6COSC017C-n, CW1).
 
 The project predicts the absorbed radiation dose rate (μGy/h) on the International Space Station from the station's position and magnetic environment. It uses NASA OSDR RadLab data from the DosTel1 and DosTel2 detectors in the Columbus module, covering 24 January – 4 November 2024. Three models are compared (Random Forest, LightGBM and a neural network), and LightGBM is used in the app.
 
-**Live app:** LIVE_APP_LINK
+**Live app:** https://iss-radiation-dose-gbhy9fvem5p5y7y6iwoe5l.streamlit.app/
 
 ## Repository structure
 
